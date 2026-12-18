@@ -159,7 +159,10 @@ if (memberResult.error || eventResult.error) {
   }
 
   async function handleLogout() {
-    if (!supabase) return;
+    if (!supabase) {
+  setError("Supabase 初始化失敗：請檢查環境變數。");
+  return;
+}
     await supabase.auth.signOut();
     setEmail("");
     setPassword("");
