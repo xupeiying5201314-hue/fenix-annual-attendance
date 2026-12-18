@@ -98,12 +98,19 @@ export default function Home() {
           .order("date", { ascending: true })
       ]);
 
-      if (memberResult.error || eventResult.error) {
-        setError(
-          memberResult.error?.message ||
-          eventResult.error?.message ||
-          "讀取資料失敗。"
-        );
+if (memberResult.error || eventResult.error) {
+  const err = memberResult.error || eventResult.error;
+
+  setError(
+    `讀取失敗：${err.message}\n` +
+    `錯誤代碼：${err.code || "無"}\n` +
+    `詳細資訊：${err.details || "無"}\n` +
+    `提示：${err.hint || "無"}`
+  );
+
+  setLoading(false);
+  return;
+}
       } else {
         setMembers(memberResult.data || []);
         setEvents(eventResult.data || []);
