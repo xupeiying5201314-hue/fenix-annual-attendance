@@ -29,7 +29,7 @@ type Attendance = {
   attended: boolean;
 };
 
-const filters = ["全部", "演唱會", "簽唱會", "公開活動", "其他"];
+const filters = ["全部", "演唱會", "簽售會", "公開活動", "其他"];
 
 const emptyForm = {
   title: "",
