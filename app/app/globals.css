@@ -1,1 +1,43 @@
 
+@import "tailwindcss";
+
+:root {
+  --background: #f5f8fc;
+  --foreground: #34465c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    "Noto Sans TC",
+    "Microsoft JhengHei",
+    sans-serif;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 2px solid #8baed1;
+  outline-offset: 3px;
+}
+
+::selection {
+  background: #dceafa;
+  color: #34465c;
+}
+
