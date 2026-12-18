@@ -111,7 +111,8 @@ setError("目前正在測試資料讀取，請稍候。");
 
         setLoading(false);
         return;
-      } else {
+      } 
+      else {
         setMembers(memberResult.data || []);
         setEvents(eventResult.data || []);
       }
