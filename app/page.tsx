@@ -111,6 +111,7 @@ if (memberResult.error || eventResult.error) {
   setLoading(false);
   return;
 }
+      
       } else {
         setMembers(memberResult.data || []);
         setEvents(eventResult.data || []);
