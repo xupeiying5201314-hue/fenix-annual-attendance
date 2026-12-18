@@ -85,7 +85,8 @@ export default function Home() {
 
       setLoading(true);
       setError("");
-
+setError("目前正在測試資料讀取，請稍候。");
+      
       const [memberResult, eventResult] = await Promise.all([
         supabase
           .from("members")
